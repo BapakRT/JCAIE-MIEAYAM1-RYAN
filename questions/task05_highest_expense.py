@@ -28,3 +28,12 @@ expenses = [
 ]
 
 # Write your solution below
+
+
+highest = max(expenses, key=lambda expense: expense["amount"])
+#lambda kasih tahu max untuk membandingkan berdasarkan amount
+
+print("Highest Expense")
+print()
+print(f"Category : {highest['category']}")
+print(f"Amount   : {highest['amount']}")

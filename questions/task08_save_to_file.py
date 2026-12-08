@@ -35,3 +35,21 @@ expenses = [
 ]
 
 # Write your solution below
+
+
+import os
+#untuk library python flder, file dan path
+
+os.makedirs("data", exist_ok=True)
+#karena ga ada path folder, pake make dirs untuk make directories
+#pathnya = data/expenses.txt
+#check, kalau ada dia = true
+
+file = open("data/expenses.txt", "w")
+
+for expense in expenses:
+    file.write(f"{expense['category']},{expense['amount']}\n")
+
+file.close()
+
+print("Expenses successfully saved.")

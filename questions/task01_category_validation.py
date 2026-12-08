@@ -24,3 +24,23 @@ Invalid category!
 """
 
 # Write your solution below
+
+expense_categories = [
+    "Food and Beverage",
+    "Transportation",
+    "Payment and Installation",
+    "Entertainment",
+    "Others",
+]
+
+#strip kalau ada spasi ga sengaja, dihapus
+category = input("Enter expense category: ").strip()
+
+#untuk lower case semua input
+validasi_lower = [c.lower() for c in expense_categories]
+
+if category.lower() in validasi_lower:
+    print("Category accepted.")
+else:
+    print("Invalid category!")
+

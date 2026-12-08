@@ -24,3 +24,19 @@ expenses = [
 """
 
 # Write your solution below
+expense = []
+
+#looping terus sampai 5 kali
+for i in range(5):
+    print(f"Expense {i + 1}")
+    #tetep dijagain pake strip buat hapus spasi yang ga perlu
+    category = input("Category: ").strip()
+    #biar amount selau Int
+    amount = int(input("Amount: "))
+
+    expense.append({
+        "Category": category,
+        "Amount": amount
+    })
+
+print(expense)
